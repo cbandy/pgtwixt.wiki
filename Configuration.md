@@ -8,7 +8,27 @@ When routing incoming connections, the information available includes:
 4. Startup parameters
 
 ```json
+{
+  "listen": {
+    "tcp": "",
+    "unix": "",
+    "ssl": {}
+  }
+}
+```
+```json
 [{
 },{
 }]
+```
+
+```toml
+[listen]
+tcp = 
+unix = 
+
+[listen.ssl]
+ca = 
+cert = 
+key =
 ```
