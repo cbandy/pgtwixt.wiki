@@ -11,6 +11,8 @@ A single daemon may need to be able to operate in a variety of modes (at the sam
 ```
 ```json
 [{
+  "match": "",
+  "conninfo": ""
 },{
 }]
 ```
