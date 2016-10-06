@@ -43,9 +43,9 @@ Use HBA file/format?
 Methods:
 - trust/reject
 - md5/password (with file option)
-- peer
-- cert
-- cached?
+- peer (map option?)
+- cert (map option?)
+- cache (with ttl option)
 
 
 ## Modes / Pooling
