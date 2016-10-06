@@ -32,3 +32,21 @@ ca =
 cert = 
 key =
 ```
+
+## Modes / Pooling
+
+1. Proxy / Passthrough<br/>
+   When a frontend connects, a corresponding backend connection is created. When the frontend disconnects, the backend disconnects.
+2. Session Pool<br/>
+   When a frontend connects, it receives a backend from a pool. When the frontend disconnects, its backend is returned to the pool.
+3. Transaction Pool<br/>
+   When a frontend connects, it receives a backend from a pool. When the frontend finishes a transaction, its backend is returned to the pool.
+
+## Scheduling / Balancing
+
+When multiple backends are defined, which one should be used?
+
+- Always round-robin?
+- Fewest connections?
+- Weights?
+- Does each backend have its own pool? Yes, pools are to manage the number of connections to a single backend.
