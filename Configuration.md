@@ -50,3 +50,4 @@ When multiple backends are defined, which one should be used?
 - Fewest connections?
 - Weights?
 - Does each backend have its own pool? Yes, pools are to manage the number of connections to a single backend.
+- Is this where repeating/duplication takes place?
