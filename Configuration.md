@@ -13,7 +13,7 @@ A single daemon may need to be able to operate in a variety of modes (at the sam
 [{
   "match": "",
   "match_option": true,
-  "conninfo": ""
+  "conninfo": "*"
 },{
 }]
 ```
