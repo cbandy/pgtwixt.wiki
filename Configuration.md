@@ -1,12 +1,5 @@
 A single daemon may need to be able to operate in a variety of modes (at the same time?)
 
-When routing incoming connections, the information available includes:
-
-1. Origin address
-2. Listen address, port
-3. SSL
-4. Startup parameters
-
 ```json
 {
   "listen": {
@@ -33,6 +26,16 @@ cert =
 key =
 ```
 
+## Routing
+
+When routing incoming connections, the information available includes:
+
+1. Origin address
+2. Listen address, port
+3. SSL
+4. Startup parameters
+
+
 ## Modes / Pooling
 
 1. Proxy / Passthrough<br/>
@@ -41,6 +44,7 @@ key =
    When a frontend connects, it receives a backend from a pool. When the frontend disconnects, its backend is returned to the pool.
 3. Transaction Pool<br/>
    When a frontend connects, it receives a backend from a pool. When the frontend finishes a transaction, its backend is returned to the pool.
+
 
 ## Scheduling / Balancing
 
