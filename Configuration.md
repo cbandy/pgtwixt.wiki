@@ -36,6 +36,18 @@ When routing incoming connections, the information available includes:
 4. Startup parameters
 
 
+## Authentication
+
+Use HBA file/format?
+
+Methods:
+- trust/reject
+- md5/password (with file option)
+- peer
+- cert
+- cached?
+
+
 ## Modes / Pooling
 
 1. Proxy / Passthrough<br/>
