@@ -1,5 +1,5 @@
-| Generic |
-| :------ |
+| Generic |     |
+| :------ | --- |
 | logfile |
 | pidfile |
 | listen_addr |
@@ -29,8 +29,8 @@
 | job_name | win32 |
 
 
-| Log  |
-| :--- |
+| Log  |     |
+| :--- | --- |
 | syslog |
 | syslog_ident |
 | syslog_facility |
@@ -40,13 +40,13 @@
 | stats_period |
 | verbose |
 
-| Console |
-| :------ |
+| Console |     |
+| :------ | --- |
 | admin_users |
 | stats_users |
 
-| Connection |
-| :--------- |
+| Connection |     |
+| :--------- | --- |
 | server_reset_query |
 | server_reset_query_always |
 | server_check_delay | keepalive |
@@ -61,8 +61,8 @@
 | dns_nxdomain_ttl |
 | dns_zone_check_period |
 
-| TLS  |
-| :--- |
+| TLS  |     |
+| :--- | --- |
 | client_tls_sslmode |
 | client_tls_key_file |
 | client_tls_cert_file |
@@ -78,15 +78,15 @@
 | server_tls_protocols |
 | server_tls_ciphers |
 
-| Dangerous |
-| :-------- |
+| Dangerous |     |
+| :-------- | --- |
 | query_timeout | long-running queries are cancelled |
 | query_wait_timeout | drop client when server isn't available |
 | client_idle_timeout | unused clients are closed |
 | idle_transaction_timeout |
 
-| Low-level |
-| :-------- |
+| Low-level |     |
+| :-------- | --- |
 | pkt_buf |
 | max_packet_size |
 | listen_backlog |
@@ -99,8 +99,8 @@
 | tcp_keepidle |
 | tcp_keepintvl |
 
-| [databases] |
-| :---------- |
+| [databases] |     |
+| :---------- | --- |
 | dbname |
 | host |
 | port |
@@ -115,6 +115,6 @@
 | datestyle |
 | timezone |
 
-| [users] |
-| :------ |
+| [users] |     |
+| :------ | --- |
 | pool_mode |
