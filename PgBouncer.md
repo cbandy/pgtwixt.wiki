@@ -17,7 +17,7 @@
 | max_user_connections |
 | pool_mode |
 | default_pool_size |
-| min_pool_size |
+| min_pool_size | pool.max_idle_conns |
 | reserve_pool_size |
 | reserve_pool_timeout |
 | server_round_robin |
@@ -47,12 +47,12 @@
 
 | Connection |     |
 | :--------- | --- |
-| server_reset_query |
+| server_reset_query | pool.reset_query |
 | server_reset_query_always |
-| server_check_delay | keepalive |
+| server_check_delay | pool.keepalive |
 | server_check_query |
-| server_lifetime |
-| server_idle_timeout |
+| server_lifetime | pool.lifetime |
+| server_idle_timeout | pool.idle_timeout |
 | server_connect_timeout |
 | server_login_retry |
 | client_login_timeout |
@@ -107,10 +107,10 @@
 | user |
 | password |
 | auth_user |
-| pool_size |
+| pool_size | pool.max_open_conns |
 | connect_query |
 | pool_mode |
-| max_db_connections |
+| max_db_connections | limit total server conns underneath this config |
 | client_encoding |
 | datestyle |
 | timezone |
