@@ -8,8 +8,8 @@ A single daemon may need to be able to operate in a variety of modes (at the sam
   },
   "logging": {},
   "frontends": [{
-    "max_connections": 0,,
-    "reserved_connections": 0
+    "max_connections": 0,
+    "reserved_connections": 0,
     "listen": {
       "tcp": "",
       "unix": "",
