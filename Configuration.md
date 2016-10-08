@@ -3,23 +3,32 @@ A single daemon may need to be able to operate in a variety of modes (at the sam
 ```json
 {
   "global": {
-    "max_client_connections": 0,
-    "reserved_client_connections": 0
+    "max_frontend_connections": 0,
+    "max_backend_connections": 0,
+    "reserved_frontend_connections": 0
   },
   "logging": {},
   "frontends": [{
+    "max_connections": 0,
     "listen": {
       "tcp": "",
       "unix": "",
       "ssl": {}
     },
-    "hba_file": "",
-    "console_database": "",
-    "max_client_connections": 0
+    "authentication": {
+      "hba_file": "",
+      "timeout": "",
+    },
+    "console_database": ""
   }],
   "backends": [{
-    "max_server_connections": 0,
-    "authentication_lifetime": "",
+    "match": "",
+    "conninfo": "",
+    "max_connections": 0,
+    "authentication": {
+      "lifetime": "",
+      "timeout": ""
+    },
     "distribution": {
       "mode": "",
       "servers": [{
@@ -67,12 +76,12 @@ Methods:
 - md5/password (with file option)
 - peer (map option?)
 - cert (map option?)
-- cache (with ttl option)
+- backend
 
 
 ## Modes / Pooling
 
-1. Proxy / Passthrough<br/>
+1. ~~Proxy / Passthrough~~ (Session Pool + lifetime = 0)<br/>
    When a frontend connects, a corresponding backend connection is created. When the frontend disconnects, the backend disconnects.
 2. Session Pool<br/>
    When a frontend connects, it receives a backend from a pool. When the frontend disconnects, its backend is returned to the pool.
