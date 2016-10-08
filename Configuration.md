@@ -2,11 +2,40 @@ A single daemon may need to be able to operate in a variety of modes (at the sam
 
 ```json
 {
-  "listen": {
-    "tcp": "",
-    "unix": "",
-    "ssl": {}
-  }
+  "global": {
+    "max_client_connections": 0,
+    "reserved_client_connections": 0
+  },
+  "logging": {},
+  "frontends": [{
+    "listen": {
+      "tcp": "",
+      "unix": "",
+      "ssl": {}
+    },
+    "hba_file": "",
+    "console_database": "",
+    "max_client_connections": 0
+  }],
+  "backends": [{
+    "max_server_connections": 0,
+    "authentication_lifetime": "",
+    "distribution": {
+      "mode": "",
+      "servers": [{
+        "weight": 0, "conninfo": ""
+      }]
+    },
+    "pool": {
+      "mode": "",
+      "connection_reset_query": "",
+      "connection_idle_timeout": "",
+      "connection_keepalive": "",
+      "connection_lifetime": "",
+      "max_idle_connections": 0,
+      "max_open_connections": 0
+    }
+  }]
 }
 ```
 ```json
@@ -18,26 +47,13 @@ A single daemon may need to be able to operate in a variety of modes (at the sam
 }]
 ```
 
-```toml
-[listen]
-tcp = 
-unix = 
-
-[listen.ssl]
-ca = 
-cert = 
-key =
-```
-
 ## Routing
 
 When routing incoming connections, the information available includes:
 
-1. Origin address<br/>
-   clientaddr?
-2. Listen address, port<br/>
-   hostaddr, port
-3. SSL?
+1. ~~Origin address~~
+2. ~~Listen address, port~~
+3. ~~SSL?~~
 4. Startup parameters<br/>
    dbname, user, client_encoding, options, application_name, GUC
 
@@ -64,12 +80,11 @@ Methods:
    When a frontend connects, it receives a backend from a pool. When the frontend finishes a transaction, its backend is returned to the pool.
 
 
-## Scheduling / Balancing
+## ~~Scheduling / Balancing~~ Distribution
 
 When multiple backends are defined, which one should be used?
 
-- Always round-robin?
-- Fewest connections?
-- Weights?
+- [Weighted] Round-robin (default)
+- Fewest connections
+- Repeat
 - Does each backend have its own pool? Yes, pools are to manage the number of connections to a single backend.
-- Is this where repeating/duplication takes place?
