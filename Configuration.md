@@ -4,12 +4,12 @@ A single daemon may need to be able to operate in a variety of modes (at the sam
 {
   "global": {
     "max_frontend_connections": 0,
-    "max_backend_connections": 0,
-    "reserved_frontend_connections": 0
+    "max_backend_connections": 0
   },
   "logging": {},
   "frontends": [{
-    "max_connections": 0,
+    "max_connections": 0,,
+    "reserved_connections": 0
     "listen": {
       "tcp": "",
       "unix": "",
