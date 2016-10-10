@@ -10,6 +10,8 @@ A single daemon may need to be able to operate in a variety of modes (at the sam
   "frontends": [{
     "max_connections": 0,
     "reserved_connections": 0,
+    "console_database": "",
+    "expand_option": true,
     "listen": {
       "tcp": "",
       "unix": "",
@@ -18,8 +20,7 @@ A single daemon may need to be able to operate in a variety of modes (at the sam
     "authentication": {
       "hba_file": "",
       "timeout": "",
-    },
-    "console_database": ""
+    }
   }],
   "backends": [{
     "match": "",
@@ -49,8 +50,7 @@ A single daemon may need to be able to operate in a variety of modes (at the sam
 ```
 ```json
 [{
-  "expand_option": true,
-  "match": "",
+  "match": "a !b c=d",
   "conninfo": "*"
 },{
 }]
