@@ -11,7 +11,7 @@ A single daemon may need to be able to operate in a variety of modes (at the sam
     "max_connections": 0,
     "reserved_connections": 0,
     "console_database": "",
-    "expand_option": true,
+    "literal_option": true,
     "listen": {
       "tcp": "",
       "unix": "",
