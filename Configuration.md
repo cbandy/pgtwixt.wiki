@@ -24,18 +24,13 @@ A single daemon may need to be able to operate in a variety of modes (at the sam
   }],
   "backends": [{
     "match": "",
-    "conninfo": "",
     "max_connections": 0,
     "authentication": {
       "lifetime": "",
       "timeout": ""
     },
-    "distribution": {
-      "mode": "",
-      "servers": [{
-        "weight": 0, "conninfo": ""
-      }]
-    },
+    "distribution": "",
+    "servers": [""],
     "pool": {
       "mode": "",
       "connection_reset_query": "",
@@ -45,6 +40,13 @@ A single daemon may need to be able to operate in a variety of modes (at the sam
       "max_idle_connections": 0,
       "max_open_connections": 0
     }
+  }]
+}
+```
+```json
+{
+  "servers": [{
+    "weight": 0, "conninfo": ""
   }]
 }
 ```
