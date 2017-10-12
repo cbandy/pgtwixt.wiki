@@ -12,7 +12,7 @@
 | auth_hba_file |
 | auth_type |
 | auth_query |
-| max_client_conn |
+| max_client_conn | global.max_frontend_connections |
 | max_db_connections |
 | max_user_connections |
 | pool_mode |
