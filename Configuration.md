@@ -76,7 +76,7 @@ Use HBA file/format?
 Methods:
 - trust/reject
 - md5/password (with file option)
-- peer (map option?)
+- [peer](https://godoc.org/golang.org/x/sys/unix#Ucred) (map option?)
 - cert (map option?)
 - backend
 
